@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "PC-91106: Sharp Circular Polarization Bound, Equality Characterization, and Quadratic Deficit Near a Quartic Acoustic Axis"
+message: "If you use this proof or verification code, please cite it as below."
+type: software
+authors:
+  - family-names: "Chen"
+    given-names: "Bo"
+    affiliation: "University of Hong Kong"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/bochencs/pc91106-quartic-acoustic-axis-polarization-bound"
